@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>007a. RAM (reeat, auto, minmax</title>
+    <style>
+        body {
+    background: #faf8f2;
+    font-family: "Inter", sans-serif;
+    padding: 40px;
+    color: #4a4a4a;
+}
+
+.ram-demo h3 {
+    color: #c49b2f;
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+}
+
+.info, .note {
+    background: #fff8dd;
+    border-left: 6px solid #e3c46b;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+    gap: 20px;
+}
+
+.box {
+    background: #f7e7b4; /* pastel sahara */
+    padding: 24px;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+    </style>
+</head>
+<body>
+  <div class="ram-demo">
+    <h3>Responsivní mřížka s auto‑fit a minmax</h3>
+
+    <p class="info">
+        Tato ukázka demonstruje, jak lze pomocí kombinace <strong>repeat()</strong>,
+        <strong>auto-fit</strong> a <strong>minmax()</strong> vytvořit flexibilní a
+        elegantní rozložení, které se automaticky přizpůsobuje dostupnému prostoru.
+    </p>
+
+    <div class="grid">
+        <div class="box">Ukázkový obsah</div>
+        <div class="box">Automatické přeuspořádání</div>
+        <div class="box">Minimální šířka 20rem</div>
+        <div class="box">Maximální flexibilita</div>
+        <div class="box">Pastelová sahara</div>
+        <div class="box">Jemné stíny</div>
+    </div>
+
+    <p class="note">
+        Každý prvek je samostatný box. Mřížka se přizpůsobuje podle šířky okna a počtu dostupných sloupců.
+    </p>
+</div>
+  
+</body>
+</html>
